@@ -23,7 +23,7 @@ export default function Home() {
     <SiteShell>
       <section className="hero-section">
         <div className="hero-artwork" aria-hidden="true">
-          <Image src="/wallpaper_1.png" alt="" fill priority sizes="100vw" className="hero-wallpaper" />
+          <Image src="/wallpaper_1.png" alt="Abstract purple CollinS desktop wallpaper" fill priority sizes="100vw" className="hero-wallpaper" />
           <div className="hero-shade" />
           <div className="hero-grid" />
         </div>
@@ -126,7 +126,7 @@ export default function Home() {
         <div className="cta-glow" />
         <div className="container cta-content">
           <Reveal><span className="eyebrow eyebrow-gold"><span className="eyebrow-pulse" /> The journey is open</span><h2>One operating system.<br /><em>More possibilities.</em></h2><p>CollinS is evolving in the open. See where it is going, take part in the conversation, or support the work behind the next chapter.</p><div className="hero-actions"><Link className="button button-gold" href="/community">Join the community <ArrowUpRight size={17} /></Link><Link className="button button-ghost" href="/support">Support CollinS <ArrowUpRight size={17} /></Link></div></Reveal>
-          <div className="cta-mark"><Image src="/Logo.png" alt="" width={300} height={300} /></div>
+          <div className="cta-mark"><Image src="/Logo.png" alt="CollinS OS logo" width={300} height={300} /></div>
         </div>
       </section>
     </SiteShell>
