@@ -26,9 +26,8 @@ export const releaseInfo = {
   architecture: 'amd64',
   downloadUrl: 'https://archive.org/download/collins-live-0.8.10.1-amd64/collins-live-0.8.10.1-amd64.iso',
   host: 'Internet Archive',
-  releaseDate: 'Not provided',
-  fileSize: 'Not provided',
-  checksum: 'Not provided',
+  fileSize: '2.2 GB',
+  checksumUrl: 'https://archive.org/download/collins-live-0.8.10.1-amd64/collins-live-0.8.10.1-amd64.iso.sha256',
 } as const;
 
 export type WalletSymbol = 'USDT' | 'USDC' | 'BTC' | 'SOL' | 'BNB';
