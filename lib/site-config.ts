@@ -14,10 +14,22 @@ export const socialLinks = [
 
 export const projectStatus = {
   label: 'Independent Linux project',
-  title: 'CollinS is still taking shape.',
+  title: 'CollinS Live is ready to explore.',
   description:
-    'The first public release is not published yet. Follow the repository for the work behind the experience and be there when the first build is ready.',
+    'The CollinS Live 0.8.10.1 amd64 image is available now. Download the supplied ISO and follow the preparation steps before booting it on your hardware.',
 };
+
+export const releaseInfo = {
+  name: 'CollinS Live',
+  version: '0.8.10.1',
+  channel: 'Live image',
+  architecture: 'amd64',
+  downloadUrl: 'https://archive.org/download/collins-live-0.8.10.1-amd64/collins-live-0.8.10.1-amd64.iso',
+  host: 'Internet Archive',
+  releaseDate: 'Not provided',
+  fileSize: 'Not provided',
+  checksum: 'Not provided',
+} as const;
 
 export type WalletSymbol = 'USDT' | 'USDC' | 'BTC' | 'SOL' | 'BNB';
 export type WalletNetwork = { label: string; chain: string; address: string };
