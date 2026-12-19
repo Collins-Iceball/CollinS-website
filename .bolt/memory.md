@@ -25,12 +25,13 @@
 ## Decisions, constraints & rationale
 
 - Next.js + React + TypeScript + Tailwind + shadcn/ui + lucide-react icons; QR library for codes.
-- First release is published and downloadable: **CollinS Live 0.8.10.1 amd64 ISO**, 2.2 GB, hosted on Internet Archive (`archive.org/download/collins-live-0.8.10.1-amd64/collins-live-0.8.10.1-amd64.iso`), with a companion `.sha256` checksum file linked from the same archive location. Downloads page shows direct download button, version, architecture, file size, host info, verification checklist, and installation steps.
+- First release is published and downloadable: **CollinS Live 0.8.10.1 amd64 ISO**, 2.2 GB, hosted on Internet Archive (`archive.org/download/collins-live-0.8.10.1-amd64/collins-live-0.8.10.1-amd64.iso`), with a companion `.sha256` checksum file linked from the same archive location. Downloads page shows direct download button, version, architecture, file size, verification checklist, and installation steps.
+- Hosting provider intentionally removed from all visible Downloads copy and release config (links still point to the archive); no "hosted on" wording remains.
 - Release date is intentionally omitted from the Downloads page (owner considers it unnecessary); no "not provided" release-date wording remains.
 - Release info, social links, metadata, nav config, wallet addresses, and brand colours centralized in config files (addresses never hardcoded in components, used exactly as supplied).
 - Canonical URLs left unset until a production domain is known; metadata uses a local fallback — sitemap and robots.txt exist.
 - Site is a donation-address interface only; it never claims to process, receive, or confirm transactions. Disclaimer shown: verify crypto/network before sending; transactions are irreversible.
-- Build and type checks pass.
+- Type checking and production build both pass.
 
 ## Open questions & assumptions
 

@@ -25,7 +25,6 @@ export const releaseInfo = {
   channel: 'Live image',
   architecture: 'amd64',
   downloadUrl: 'https://archive.org/download/collins-live-0.8.10.1-amd64/collins-live-0.8.10.1-amd64.iso',
-  host: 'Internet Archive',
   fileSize: '2.2 GB',
   checksumUrl: 'https://archive.org/download/collins-live-0.8.10.1-amd64/collins-live-0.8.10.1-amd64.iso.sha256',
 } as const;
