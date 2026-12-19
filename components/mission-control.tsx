@@ -12,10 +12,10 @@ const controlViews = [
     icon: Activity,
     eyebrow: 'Current state',
     title: 'Building in the open.',
-    body: 'CollinS is an independent Linux project in development. The first public release is not published yet.',
+    body: 'CollinS is an independent Linux project. The ISO is live and running — download it and try it today.',
     stats: [
-      ['Release channel', 'Development'],
-      ['Public build', 'Not yet'],
+      ['Release channel', 'Stable'],
+      ['Public build', 'Live'],
       ['Project home', 'GitHub'],
     ],
   },
