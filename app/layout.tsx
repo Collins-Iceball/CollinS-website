@@ -11,6 +11,9 @@ export const metadata: Metadata = {
     template: '%s — CollinS OS',
   },
   description: 'CollinS is an independently developed Linux-based operating system built around freedom, efficiency, flexibility, and personality.',
+  verification: {
+    google: 'k1PJ9-LrNyH-OwMtNL8kFohmLEk8iKA97iKjGgd4LQU',
+  },
   icons: { icon: '/Logo.png', shortcut: '/Logo.png', apple: '/Logo.png' },
   openGraph: {
     title: 'CollinS OS — Experience computing differently',
