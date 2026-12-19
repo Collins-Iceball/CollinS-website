@@ -14,8 +14,8 @@ const controlViews = [
     title: 'Building in the open.',
     body: 'CollinS is an independent Linux project in development. The first public release is not published yet.',
     stats: [
-      ['Release channel', 'Development'],
-      ['Public build', 'Not yet'],
+      ['Release channel', 'Stable'],
+      ['Public build', 'Live'],
       ['Project home', 'GitHub'],
     ],
   },
