@@ -29,12 +29,12 @@ export default function Home() {
         </div>
         <div className="container hero-content">
           <Reveal className="hero-copy">
-            <span className="eyebrow eyebrow-gold"><span className="eyebrow-pulse" /> The independent Linux experience</span>
+            <span className="eyebrow eyebrow-gold"><span className="eyebrow-pulse" /> The independent Linux experience · Live 0.8.10.1</span>
             <h1>Meet CollinS.<br /><em>Experience</em> computing differently.</h1>
             <p className="hero-intro">More than an operating system. A custom Linux experience built around freedom, efficiency, flexibility, and a desktop with its own personality.</p>
             <div className="hero-actions">
               <Link className="button button-gold" href="/about">Explore CollinS <ArrowUpRight size={17} /></Link>
-              <Link className="button button-ghost" href="/downloads">See the project status <ArrowDownRight size={17} /></Link>
+              <Link className="button button-ghost" href="/downloads">Get CollinS Live <ArrowDownRight size={17} /></Link>
             </div>
           </Reveal>
           <Reveal className="hero-signal" delay={200}>
@@ -45,7 +45,7 @@ export default function Home() {
         <div className="container hero-bottomline">
           <span>01 / 05</span>
           <span className="scroll-prompt"><span className="scroll-wheel" /> Scroll to discover</span>
-          <span className="hero-location">Independent. Open. In progress.</span>
+          <span className="hero-location">Released. Independent. Evolving.</span>
         </div>
       </section>
 
@@ -96,8 +96,8 @@ export default function Home() {
             <span className="section-index">03 — A fresh beginning</span>
             <h2>Your computer deserves<br /><span>a fresh beginning.</span></h2>
             <p>CollinS aims to make a modern Linux desktop experience accessible to people with different hardware capabilities, including older computers where a thoughtful, efficient system can make a real difference.</p>
-            <p className="muted-copy">Actual compatibility depends on your processor architecture, graphics, drivers, firmware, and the requirements of each build. We will publish verified details alongside the first release.</p>
-            <Link className="button button-dark" href="/downloads">Follow release progress <ArrowUpRight size={17} /></Link>
+            <p className="muted-copy">Actual compatibility depends on your processor architecture, graphics, drivers, firmware, and the requirements of each build. Verified build details and download information are available on the releases page.</p>
+            <Link className="button button-dark" href="/downloads">View the available release <ArrowUpRight size={17} /></Link>
           </Reveal>
           <Reveal className="hardware-diagram" delay={160}>
             <div className="diagram-card diagram-card-main"><Wifi size={19} /><span>Connected<br /><strong>to possibility</strong></span><i /></div>
