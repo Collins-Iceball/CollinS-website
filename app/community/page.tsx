@@ -1,9 +1,10 @@
-import { ArrowUpRight, Bug, Code2, FileText, Github, HeartHandshake, MessageCircle, Palette, Radio, UsersRound } from 'lucide-react';
+import { ArrowUpRight, Bug, Code2, FileText, Github, HeartHandshake, MessageCircle, Palette, UsersRound } from 'lucide-react';
 import { SiteShell } from '@/components/site-shell';
 import { Reveal } from '@/components/reveal';
 import { PageHero } from '@/components/page-hero';
+import { XIcon } from '@/components/x-icon';
 import { pageMetadata } from '@/lib/seo';
-import { repositoryUrl, socialLinks } from '@/lib/site-config';
+import { repositoryUrl, xUrl } from '@/lib/site-config';
 
 export const metadata = pageMetadata({
   title: 'Community',
@@ -59,9 +60,14 @@ export default function CommunityPage() {
               Follow the repository for source code and project updates. Open an issue when something feels off, suggest a better direction, or simply tell
               us what would make the experience more welcoming.
             </p>
-            <a className="button button-dark" href={repositoryUrl} target="_blank" rel="noreferrer">
-              <Github size={17} aria-hidden="true" /> Visit CollinS on GitHub <ArrowUpRight size={16} aria-hidden="true" />
-            </a>
+            <div className="community-actions">
+              <a className="button button-dark" href={repositoryUrl} target="_blank" rel="noreferrer">
+                <Github size={17} aria-hidden="true" /> Visit CollinS on GitHub <ArrowUpRight size={16} aria-hidden="true" />
+              </a>
+              <a className="text-link" href={xUrl} target="_blank" rel="noreferrer">
+                Follow @collins_X64 on X <ArrowUpRight size={15} aria-hidden="true" />
+              </a>
+            </div>
           </Reveal>
         </div>
       </section>
@@ -108,7 +114,7 @@ export default function CommunityPage() {
               <br />
               <span>close.</span>
             </h2>
-            <p>Only verified project channels belong here. For now, GitHub is the official home for the CollinS conversation.</p>
+            <p>Only verified project channels belong here. GitHub is the official home for the CollinS conversation, and X carries quick updates from the project.</p>
           </Reveal>
           <Reveal className="channels-panel" delay={140}>
             <div className="channel-primary">
@@ -124,16 +130,18 @@ export default function CommunityPage() {
                 <ArrowUpRight size={19} aria-hidden="true" />
               </a>
             </div>
-            <div className="channel-secondary">
+            <div className="channel-primary">
+              <div className="channel-icon">
+                <XIcon size={21} />
+              </div>
               <div>
-                <Radio size={18} aria-hidden="true" />
-                <span>Other social channels will appear here when official links are ready.</span>
+                <span>Project updates</span>
+                <strong>@collins_X64 on X</strong>
+                <p>Build progress, release notes, and short posts from the CollinS project.</p>
               </div>
-              <div className="social-ready">
-                {socialLinks.map((social) => (
-                  <span key={social.label}>{social.label}</span>
-                ))}
-              </div>
+              <a href={xUrl} target="_blank" rel="noreferrer" aria-label="Follow CollinS on X">
+                <ArrowUpRight size={19} aria-hidden="true" />
+              </a>
             </div>
           </Reveal>
         </div>

@@ -5,7 +5,7 @@ import { Reveal } from '@/components/reveal';
 import { PageHero } from '@/components/page-hero';
 import { MissionControl } from '@/components/mission-control';
 import { pageMetadata } from '@/lib/seo';
-import { repositoryUrl } from '@/lib/site-config';
+import { releaseInfo, repositoryUrl } from '@/lib/site-config';
 
 export const metadata = pageMetadata({
   title: 'About CollinS',
@@ -60,7 +60,7 @@ export default function AboutPage() {
               CollinS is an independent Linux project shaped around the idea that an operating system can be both capable and personal.
             </p>
             <p>
-              CollinS is actively developed, and its first public build, CollinS Live 0.8.10.1 for amd64, is now available. The project is being built with a
+              CollinS is actively developed, and its latest public build, {releaseInfo.name} {releaseInfo.version} for {releaseInfo.architecture}, is now available. The project is being built with a
               clear eye on the experience of using a computer: the rhythm of opening an app, the confidence of finding your way around, the freedom to look
               under the hood when you want to.
             </p>
@@ -155,8 +155,10 @@ export default function AboutPage() {
             <div className="timeline-item timeline-item-active">
               <span>RELEASED</span>
               <div>
-                <strong>CollinS Live 0.8.10.1</strong>
-                <p>The first public amd64 build is available to download from the release page.</p>
+                <strong>
+                  {releaseInfo.name} {releaseInfo.version}
+                </strong>
+                <p>The current public amd64 build is available to download from the release page.</p>
               </div>
             </div>
             <div className="timeline-item">

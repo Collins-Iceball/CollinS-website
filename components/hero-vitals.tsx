@@ -5,7 +5,7 @@ import { releaseInfo } from '@/lib/site-config';
 const bars = [34, 58, 44, 76, 52, 88, 64, 96, 58, 74, 46, 82, 54, 68, 42, 90, 62, 78, 50, 70, 44, 84, 56, 92, 48, 72, 40, 66, 58, 80, 46, 64];
 
 const facts = [
-  ['Build', releaseInfo.version],
+  ['Build', releaseInfo.shortVersion],
   ['Arch', releaseInfo.architecture],
   ['ISO size', releaseInfo.fileSize],
   ['Channel', releaseInfo.statusChannel],

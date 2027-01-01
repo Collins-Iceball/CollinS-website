@@ -2869,6 +2869,18 @@ p {
   max-width: 520px;
 }
 
+.community-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 22px;
+  margin-top: 26px;
+}
+
+.community-actions .text-link {
+  margin-top: 0;
+}
+
 .contribution-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -2970,6 +2982,10 @@ p {
   border-bottom: 1px solid var(--line-light);
 }
 
+.channel-primary:last-child {
+  border-bottom: 0;
+}
+
 .channel-icon {
   display: grid;
   flex: none;
@@ -3026,43 +3042,6 @@ p {
   background: var(--ink);
   color: var(--gold);
   transform: translate(2px, -2px);
-}
-
-.channel-secondary {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 20px;
-  padding: 18px 0;
-  color: var(--muted-light);
-  font-size: 12px;
-}
-
-.channel-secondary > div:first-child {
-  display: flex;
-  gap: 9px;
-  align-items: center;
-}
-
-.channel-secondary svg {
-  flex: none;
-  color: var(--gold-deep);
-}
-
-.social-ready {
-  display: flex;
-  gap: 8px;
-}
-
-.social-ready span {
-  padding: 5px 10px;
-  border: 1px solid var(--line-light);
-  border-radius: var(--radius-pill);
-  color: var(--gold-deep);
-  font-family: var(--font-mono), monospace;
-  font-size: 9px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
 }
 
 .community-cta {

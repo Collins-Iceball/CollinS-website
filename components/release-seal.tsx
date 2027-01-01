@@ -2,7 +2,7 @@ import { Download } from 'lucide-react';
 import { releaseInfo } from '@/lib/site-config';
 
 export function ReleaseSeal() {
-  const ringText = `COLLINS LIVE ${releaseInfo.version} · ${releaseInfo.architecture.toUpperCase()} · ${releaseInfo.statusChannel.toUpperCase()} · LIVE PUBLIC BUILD · `;
+  const ringText = `COLLINS LIVE ${releaseInfo.shortVersion.toUpperCase()} · ${releaseInfo.architecture.toUpperCase()} · ${releaseInfo.statusChannel.toUpperCase()} · LIVE PUBLIC BUILD · `;
 
   return (
     <div className="seal" aria-hidden="true">
@@ -21,7 +21,7 @@ export function ReleaseSeal() {
       <div className="seal-core">
         <Download size={21} aria-hidden="true" />
         <strong>CollinS</strong>
-        <span>OS · {releaseInfo.version}</span>
+        <span>OS ({releaseInfo.build})</span>
       </div>
     </div>
   );

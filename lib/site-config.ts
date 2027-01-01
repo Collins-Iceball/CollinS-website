@@ -8,28 +8,35 @@ export const navItems = [
   { label: 'Support', href: '/support' },
 ] as const;
 
+export const xUrl = 'https://x.com/collins_X64';
+
 export const socialLinks = [
   { label: 'GitHub', href: repositoryUrl, icon: 'github' },
+  { label: 'X', href: xUrl, icon: 'x' },
 ] as const;
 
 export const projectStatus = {
   label: 'Independent Linux project',
   title: 'CollinS Live is ready to explore.',
   description:
-    'The CollinS Live 0.8.10.1 amd64 image is available now. Download the supplied ISO and follow the preparation steps before booting it on your hardware.',
+    'The CollinS Live 1.2 Phoenix (96c1602) amd64 image is available now. Download the supplied ISO and follow the preparation steps before booting it on your hardware.',
 };
 
 export const releaseInfo = {
   name: 'CollinS Live',
-  version: '0.8.10.1',
+  version: '1.2 Phoenix (96c1602)',
+  shortVersion: '1.2 Phoenix',
+  build: '96c1602',
   channel: 'Live image',
   statusChannel: 'Stable',
   buildStatus: 'Live public build',
   architecture: 'amd64',
+  // Archive.org still serves the ISO under its original 0.8.10.1 asset name, so the
+  // filename and URLs stay matched to the file that actually downloads and hashes.
   fileName: 'collins-live-0.8.10.1-amd64.iso',
   downloadUrl: 'https://archive.org/download/collins-live-0.8.10.1-amd64/collins-live-0.8.10.1-amd64.iso',
   archiveUrl: 'https://archive.org/details/collins-live-0.8.10.1-amd64',
-  fileSize: '2.2 GB',
+  fileSize: '2.7 GB',
   checksumUrl: 'https://archive.org/download/collins-live-0.8.10.1-amd64/collins-live-0.8.10.1-amd64.iso.sha256',
 } as const;
 
