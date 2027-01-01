@@ -1,134 +1,37 @@
 import Image from 'next/image';
-import Link from 'next/link';
-import { ArrowDownRight, ArrowUpRight, Cpu, Gauge, GitBranch, Layers3, MoveUpRight, Sparkles, Terminal, Users, Wifi } from 'lucide-react';
-import { SiteShell } from '@/components/site-shell';
-import { Reveal } from '@/components/reveal';
-import { MissionControl } from '@/components/mission-control';
-import { repositoryUrl } from '@/lib/site-config';
-
-const pillars = [
-  { number: '01', icon: Gauge, title: 'Light on resources', body: 'A focused Linux experience with room left for the things you actually want to do.' },
-  { number: '02', icon: Layers3, title: 'Made to feel personal', body: 'A distinctive desktop direction that treats the operating system as part of the experience.' },
-  { number: '03', icon: GitBranch, title: 'Open by nature', body: 'A project you can inspect, learn from, contribute to, and make your own.' },
-];
-
-const reasons = [
-  { icon: Cpu, title: 'A fresh beginning', body: 'Give capable hardware a new reason to stay useful, with a desktop experience designed for clarity.' },
-  { icon: Terminal, title: 'Space to explore', body: 'Move between everyday work, tinkering, and deeper system discovery without changing who you are.' },
-  { icon: Users, title: 'A project with people behind it', body: 'Follow an independent build in public and help shape what CollinS becomes next.' },
-];
 
 export default function Home() {
   return (
-    <SiteShell>
-      <section className="hero-section">
-        <div className="hero-artwork" aria-hidden="true">
-          <Image src="/wallpaper_1.png" alt="Abstract purple CollinS desktop wallpaper" fill priority sizes="100vw" className="hero-wallpaper" />
-          <div className="hero-shade" />
-          <div className="hero-grid" />
-        </div>
-        <div className="container hero-content">
-          <Reveal className="hero-copy">
-            <span className="eyebrow eyebrow-gold"><span className="eyebrow-pulse" /> The independent Linux experience · Live 0.8.10.1</span>
-            <h1>Meet CollinS.<br /><em>Experience</em> computing differently.</h1>
-            <p className="hero-intro">More than an operating system. A custom Linux experience built around freedom, efficiency, flexibility, and a desktop with its own personality.</p>
-            <div className="hero-actions">
-              <Link className="button button-gold" href="/about">Explore CollinS <ArrowUpRight size={17} /></Link>
-              <Link className="button button-ghost" href="/downloads">Get CollinS Live <ArrowDownRight size={17} /></Link>
-            </div>
-          </Reveal>
-          <Reveal className="hero-signal" delay={200}>
-            <div className="signal-line" />
-            <span>Dream / Create / Achieve more</span>
-          </Reveal>
-        </div>
-        <div className="container hero-bottomline">
-          <span>01 / 05</span>
-          <span className="scroll-prompt"><span className="scroll-wheel" /> Scroll to discover</span>
-          <span className="hero-location">Released. Independent. Evolving.</span>
-        </div>
+    <main className="move-page">
+      <style>{`
+        .move-page{--gold:#f4b942;--ivory:#f2f0e9;min-height:100svh;display:grid;place-items:center;position:relative;overflow:hidden;padding:32px 20px;color:var(--ivory);background:radial-gradient(ellipse at 50% 10%,rgba(244,185,66,.14),transparent 38%),#0b0c0e;font-family:var(--font-display),sans-serif}
+        .move-page:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.18;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:52px 52px;mask-image:linear-gradient(#000,transparent 85%)}
+        .move-card{position:relative;width:min(100%,740px);padding:clamp(32px,7vw,72px);text-align:center;border:1px solid rgba(244,185,66,.22);border-radius:26px;background:linear-gradient(145deg,rgba(25,28,32,.97),rgba(18,20,23,.96));box-shadow:0 32px 100px #0008,inset 0 1px #ffffff0d,0 0 80px #f4b9420d;backdrop-filter:blur(18px);animation:move-in .75s ease both}
+        .move-logo{width:76px;height:76px;object-fit:contain;margin:0 auto 26px;filter:drop-shadow(0 0 24px #f4b94230)}
+        .move-kicker{display:inline-flex;align-items:center;gap:10px;color:#ffd76e;font:11px var(--font-mono),monospace;letter-spacing:.16em;text-transform:uppercase}
+        .move-dot{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 14px var(--gold)}
+        .move-card h1{margin:22px 0 16px;font-size:clamp(48px,9vw,86px);line-height:.98;letter-spacing:-.075em;font-weight:600}
+        .move-card h1 span{color:var(--gold)}
+        .move-copy{max-width:510px;margin:0 auto;color:#a8a9a7;font-size:clamp(15px,2vw,18px);line-height:1.75}
+        .move-address{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap;margin:32px auto 22px;padding:15px 18px;max-width:520px;border:1px solid #ffffff1a;border-radius:12px;background:#0004;font:13px var(--font-mono),monospace;overflow-wrap:anywhere}
+        .move-address strong{color:var(--gold)}
+        .move-button{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:54px;padding:0 25px;border-radius:9px;background:linear-gradient(135deg,#ffd76e,#f4b942);color:#17130b;text-decoration:none;font-weight:700;box-shadow:0 10px 32px #f4b94230;transition:transform .2s ease,box-shadow .2s ease}
+        .move-button:hover{transform:translateY(-3px);box-shadow:0 16px 38px #f4b94245}
+        .move-button:focus-visible{outline:3px solid var(--ivory);outline-offset:4px}
+        .move-note{margin:26px 0 0;color:#777a7d;font:10px var(--font-mono),monospace;letter-spacing:.12em;text-transform:uppercase}
+        @keyframes move-in{from{opacity:0;transform:translateY(18px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
+        @media(max-width:520px){.move-card{border-radius:20px}.move-address{font-size:11px}}
+        @media(prefers-reduced-motion:reduce){.move-card{animation:none}.move-button{transition:none}}
+      `}</style>
+      <section className="move-card" aria-labelledby="move-heading">
+        <Image className="move-logo" src="/Logo.png" alt="CollinS logo" width={76} height={76} priority />
+        <div className="move-kicker"><span className="move-dot" /> Official website update</div>
+        <h1 id="move-heading">We’ve <span>moved.</span></h1>
+        <p className="move-copy">CollinS has a new home. Our official website has moved to a new address, bringing you the same project with a fresh experience. Update your bookmarks so you can find us again.</p>
+        <div className="move-address"><strong>NEW ADDRESS</strong> collins-os.pages.dev</div>
+        <a className="move-button" href="https://collins-os.pages.dev" rel="noopener noreferrer">Visit the new CollinS website <span aria-hidden="true">↗</span></a>
+        <p className="move-note">Please update your bookmarks · CollinS</p>
       </section>
-
-      <section className="intro-section section-dark">
-        <div className="container intro-grid">
-          <Reveal>
-            <span className="section-index">01 — Introducing CollinS</span>
-            <h2>A different experience.<br /><span>A different perspective.</span></h2>
-          </Reveal>
-          <Reveal className="intro-copy" delay={150}>
-            <p className="lead-copy">CollinS is an independently developed, Linux-based operating system with a clear point of view: technology should empower, not get in your way.</p>
-            <p>It is being shaped as a focused, enjoyable place to work, create, learn, and explore. Not a distribution built to be everything to everyone — a considered desktop experience built one decision at a time.</p>
-            <Link className="text-link" href="/about">Discover the vision <ArrowUpRight size={15} /></Link>
-          </Reveal>
-        </div>
-        <div className="container pillar-grid">
-          {pillars.map((pillar, index) => {
-            const Icon = pillar.icon;
-            return <Reveal key={pillar.number} delay={index * 100} className="pillar">
-              <div className="pillar-top"><span>{pillar.number}</span><Icon size={21} strokeWidth={1.5} /></div>
-              <h3>{pillar.title}</h3>
-              <p>{pillar.body}</p>
-            </Reveal>;
-          })}
-        </div>
-      </section>
-
-      <section className="feature-section section-ink">
-        <div className="container feature-grid">
-          <Reveal className="feature-copy">
-            <span className="section-index section-index-light">02 — The idea</span>
-            <h2>Less overhead.<br /><span>More room to do things.</span></h2>
-            <p>CollinS is being built with an appreciation for the resources inside your machine. The goal is a responsive experience that stays out of the way — without losing the details that make a desktop feel like yours.</p>
-            <div className="metric-line"><span className="metric-dot" /><span>Focused by design</span><strong>01</strong></div>
-          </Reveal>
-          <Reveal className="feature-visual" delay={150}>
-            <div className="orbit orbit-one" />
-            <div className="orbit orbit-two" />
-            <div className="visual-core"><Image src="/Logo.png" alt="CollinS logo" width={190} height={190} /></div>
-            <div className="visual-caption"><Sparkles size={16} /><span>A desktop with<br />its own personality.</span></div>
-          </Reveal>
-        </div>
-      </section>
-
-      <section className="hardware-section section-paper">
-        <div className="container hardware-layout">
-          <Reveal className="hardware-copy">
-            <span className="section-index">03 — A fresh beginning</span>
-            <h2>Your computer deserves<br /><span>a fresh beginning.</span></h2>
-            <p>CollinS aims to make a modern Linux desktop experience accessible to people with different hardware capabilities, including older computers where a thoughtful, efficient system can make a real difference.</p>
-            <p className="muted-copy">Actual compatibility depends on your processor architecture, graphics, drivers, firmware, and the requirements of each build. Verified build details and download information are available on the releases page.</p>
-            <Link className="button button-dark" href="/downloads">View the available release <ArrowUpRight size={17} /></Link>
-          </Reveal>
-          <Reveal className="hardware-diagram" delay={160}>
-            <div className="diagram-card diagram-card-main"><Wifi size={19} /><span>Connected<br /><strong>to possibility</strong></span><i /></div>
-            <div className="diagram-card diagram-card-side"><span>Flexible by<br /><strong>nature</strong></span><ArrowUpRight size={18} /></div>
-            <div className="diagram-line diagram-line-one" /><div className="diagram-line diagram-line-two" />
-            <div className="diagram-label label-one">Different machines</div><div className="diagram-label label-two">One perspective</div>
-          </Reveal>
-        </div>
-      </section>
-
-      <section className="reasons-section section-dark">
-        <div className="container">
-          <Reveal className="section-heading-row">
-            <div><span className="section-index section-index-light">04 — Why CollinS</span><h2>Built to explore.<br /><span>Designed to enjoy.</span></h2></div>
-            <p>Freedom should feel effortless. Whether you are here to get things done or see what your computer can become, CollinS is an invitation to look closer.</p>
-          </Reveal>
-          <div className="reason-grid">
-            {reasons.map((reason, index) => { const Icon = reason.icon; return <Reveal key={reason.title} className="reason-card" delay={index * 110}><div className="reason-icon"><Icon size={21} /></div><span className="reason-number">0{index + 1}</span><h3>{reason.title}</h3><p>{reason.body}</p><ArrowUpRight className="reason-arrow" size={19} /></Reveal>; })}
-          </div>
-        </div>
-      </section>
-
-      <MissionControl />
-
-      <section className="cta-section">
-        <div className="cta-glow" />
-        <div className="container cta-content">
-          <Reveal><span className="eyebrow eyebrow-gold"><span className="eyebrow-pulse" /> The journey is open</span><h2>One operating system.<br /><em>More possibilities.</em></h2><p>CollinS is evolving in the open. See where it is going, take part in the conversation, or support the work behind the next chapter.</p><div className="hero-actions"><Link className="button button-gold" href="/community">Join the community <ArrowUpRight size={17} /></Link><Link className="button button-ghost" href="/support">Support CollinS <ArrowUpRight size={17} /></Link></div></Reveal>
-          <div className="cta-mark"><Image src="/Logo.png" alt="CollinS OS logo" width={300} height={300} /></div>
-        </div>
-      </section>
-    </SiteShell>
+    </main>
   );
 }
