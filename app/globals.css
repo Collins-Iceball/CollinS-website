@@ -207,3 +207,160 @@ h1 em, h2 span, h3 span { color: var(--gold); font-style: normal; }
   .readout-stats { grid-template-columns: 1fr; gap: 12px; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; }.reveal { opacity: 1; transform: none; } }
+
+
+/* CollinS interactive finish — preserve the original ink, ivory and gold palette. */
+:root {
+  --radius: 1.1rem;
+  --surface-glass: rgba(25, 28, 32, .76);
+  --surface-edge: rgba(255, 255, 255, .11);
+  --gold-glow: rgba(244, 185, 66, .16);
+}
+::selection { color: var(--ink); background: var(--gold); }
+:focus-visible { outline: 2px solid var(--gold-bright); outline-offset: 4px; }
+.site-header {
+  top: 14px;
+  border: 0;
+  background: transparent;
+  backdrop-filter: none;
+}
+.site-header-home { background: transparent; border: 0; }
+.header-inner {
+  height: 72px;
+  padding: 0 22px;
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 999px;
+  background: rgba(18,20,23,.78);
+  box-shadow: 0 12px 36px rgba(0,0,0,.24), inset 0 1px rgba(255,255,255,.06);
+  backdrop-filter: blur(22px) saturate(140%);
+  -webkit-backdrop-filter: blur(22px) saturate(140%);
+}
+.desktop-nav { gap: 7px; }
+.nav-link {
+  padding: 10px 13px;
+  border-radius: 999px;
+  color: rgba(242,240,233,.68);
+  transition: color .25s ease, background .25s ease, box-shadow .25s ease;
+}
+.nav-link::after { display: none; }
+.nav-link:hover, .nav-link-active {
+  color: var(--paper);
+  background: rgba(244,185,66,.11);
+  box-shadow: inset 0 0 0 1px rgba(244,185,66,.12);
+}
+.header-github {
+  border-radius: 999px;
+  padding: 10px 15px;
+  background: rgba(255,255,255,.035);
+}
+.button {
+  position: relative;
+  overflow: hidden;
+  border-radius: 999px;
+  box-shadow: 0 5px 14px rgba(0,0,0,.16), inset 0 1px rgba(255,255,255,.22);
+  transition: transform .28s cubic-bezier(.2,.75,.25,1), box-shadow .28s ease, background .25s ease, border-color .25s ease;
+}
+.button::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(115deg, transparent 25%, rgba(255,255,255,.19) 48%, transparent 70%);
+  transform: translateX(-120%);
+  transition: transform .65s ease;
+}
+.button:hover { transform: translateY(-3px); box-shadow: 0 12px 24px rgba(0,0,0,.23), 0 0 22px var(--gold-glow); }
+.button:hover::after { transform: translateX(120%); }
+.button:active { transform: translateY(0) scale(.98); }
+.button-gold { box-shadow: 0 7px 22px rgba(244,185,66,.18), inset 0 1px rgba(255,255,255,.35); }
+.button-ghost { background: rgba(255,255,255,.045); backdrop-filter: blur(12px); }
+.pillar, .reason-card, .install-step, .release-status-panel, .mission-console,
+.diagram-card, .donation-panel, .contribution-card, .value-card, .channel-card,
+.support-card, .timeline-item, .notes-card {
+  border-radius: 1.15rem;
+  box-shadow: 0 12px 30px rgba(0,0,0,.12), inset 0 1px rgba(255,255,255,.035);
+}
+.pillar, .install-step {
+  transition: transform .35s cubic-bezier(.2,.7,.2,1), background .3s ease, box-shadow .3s ease;
+}
+.pillar:hover, .install-step:hover {
+  transform: translateY(-5px);
+  background: linear-gradient(145deg, #1d2024, #141619);
+  box-shadow: 0 18px 38px rgba(0,0,0,.22), inset 0 1px rgba(255,255,255,.07);
+}
+.reason-card {
+  overflow: hidden;
+  background: linear-gradient(145deg, rgba(255,255,255,.035), rgba(255,255,255,.012));
+  box-shadow: 0 10px 28px rgba(0,0,0,.12), inset 0 1px rgba(255,255,255,.055);
+}
+.reason-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  background: radial-gradient(circle at 15% 0%, rgba(244,185,66,.13), transparent 52%);
+  transition: opacity .35s ease;
+}
+.reason-card:hover {
+  transform: translateY(-7px);
+  border-color: rgba(244,185,66,.42);
+  background: linear-gradient(145deg, rgba(244,185,66,.075), rgba(255,255,255,.015));
+  box-shadow: 0 20px 42px rgba(0,0,0,.22), 0 0 28px rgba(244,185,66,.055);
+}
+.reason-card:hover::before { opacity: 1; }
+.reason-icon, .install-icon, .status-icon, .readout-icon {
+  border-radius: .85rem;
+  background: linear-gradient(145deg, rgba(244,185,66,.12), rgba(244,185,66,.025));
+  box-shadow: inset 2px 2px 6px rgba(0,0,0,.2), inset -1px -1px 5px rgba(255,255,255,.035);
+}
+.status-icon { border-radius: 1rem; }
+.release-status-panel {
+  border: 1px solid rgba(244,185,66,.14);
+  background: radial-gradient(circle at 100% 0%, rgba(244,185,66,.12), transparent 42%), linear-gradient(145deg,#191c20,#0b0c0e);
+  box-shadow: 0 22px 55px rgba(0,0,0,.25), inset 0 1px rgba(255,255,255,.055);
+}
+.mission-console {
+  overflow: hidden;
+  border-radius: 1.35rem;
+  box-shadow: 0 24px 65px rgba(0,0,0,.28), inset 0 1px rgba(255,255,255,.06);
+}
+.mission-tab { border-radius: .8rem; }
+.mission-tab-active { box-shadow: inset 0 1px rgba(255,255,255,.06), 0 5px 18px rgba(0,0,0,.12); }
+.diagram-card {
+  border-radius: .95rem;
+  box-shadow: 8px 12px 24px rgba(16,17,18,.09), inset 0 1px rgba(255,255,255,.8);
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+.diagram-card:hover { transform: translateY(-5px) rotate(-1deg); box-shadow: 10px 18px 28px rgba(16,17,18,.14); }
+.stamp-ring, .community-orbit-ring {
+  box-shadow: 0 0 0 12px rgba(244,185,66,.025), 0 0 0 24px rgba(244,185,66,.018), inset 0 0 38px rgba(244,185,66,.045);
+}
+.visual-core {
+  backdrop-filter: blur(8px);
+  box-shadow: 0 18px 50px rgba(0,0,0,.2), 0 0 85px rgba(244,185,66,.13), inset 0 1px rgba(255,255,255,.16);
+}
+.text-link, .fact-link, .footer-links a, .mission-console-bottom a {
+  transition: color .22s ease, gap .22s ease, opacity .22s ease;
+}
+.site-footer { background: linear-gradient(180deg,#101215,var(--ink) 55%); }
+.section-paper .diagram-card, .section-paper .release-facts, .section-paper .hardware-diagram {
+  box-shadow: 0 12px 30px rgba(16,17,18,.055);
+}
+@media (max-width: 900px) {
+  .site-header { top: 10px; }
+  .header-inner { height: 66px; padding: 0 17px; }
+  .mobile-nav { margin-top: 9px; border: 1px solid rgba(255,255,255,.1); border-radius: 1.1rem; background: rgba(18,20,23,.96); box-shadow: 0 18px 45px rgba(0,0,0,.3); backdrop-filter: blur(20px); }
+  .mobile-nav-open { max-height: 440px; padding: 0 18px; }
+  .mobile-nav-link { border-bottom-color: rgba(255,255,255,.08); }
+}
+@media (max-width: 600px) {
+  .site-header { top: 8px; }
+  .header-inner { height: 62px; }
+  .hero-section { padding-top: 12px; }
+  .pillar, .reason-card, .install-step, .release-status-panel { border-radius: 1rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .button::after, .reason-card::before { display: none; }
+  .button:hover, .pillar:hover, .install-step:hover, .reason-card:hover, .diagram-card:hover { transform: none; }
+}
