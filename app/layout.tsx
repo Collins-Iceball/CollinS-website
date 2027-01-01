@@ -6,6 +6,7 @@ const spaceGrotesk = Space_Grotesk({ subsets: ['latin'], variable: '--font-displ
 const dmMono = DM_Mono({ subsets: ['latin'], weight: ['400', '500'], variable: '--font-mono' });
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://collins-os.pages.dev'),
   title: {
     default: 'CollinS OS — Experience computing differently',
     template: '%s — CollinS OS',
