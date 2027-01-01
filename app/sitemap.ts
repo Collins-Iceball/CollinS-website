@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next';
 
-const siteUrl = 'https://collins-os.netlify.app';
+const siteUrl = 'https://collins-os.pages.dev';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
