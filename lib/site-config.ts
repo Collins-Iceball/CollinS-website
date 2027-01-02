@@ -34,8 +34,8 @@ export const releaseInfo = {
   fileName: 'collins-1.2-phoenix-amd64.iso',
   downloadUrl: 'https://archive.org/download/collins-1.2-phoenix-amd64/collins-1.2-phoenix-amd64.iso',
   archiveUrl: 'https://archive.org/details/collins-1.2-phoenix-amd64',
-  fileSize: '2.7 GB',
-  checksumUrl: 'https://archive.org/download/collins-1.2-phoenix-amd64/collins-1.2-phoenix-amd64.iso.sha256',
+  fileSize: '2.5 GB',
+  checksumUrl: 'https://archive.org/download/collins-1.2-phoenix-amd64.iso/collins-1.2-phoenix-amd64.iso.sha256',
 } as const;
 
 export type WalletSymbol = 'USDT' | 'USDC' | 'BTC' | 'SOL' | 'BNB';
