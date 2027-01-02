@@ -8,25 +8,34 @@ export const navItems = [
   { label: 'Support', href: '/support' },
 ] as const;
 
+export const xUrl = 'https://x.com/collins_X64';
+
 export const socialLinks = [
   { label: 'GitHub', href: repositoryUrl, icon: 'github' },
+  { label: 'X', href: xUrl, icon: 'x' },
 ] as const;
 
 export const projectStatus = {
   label: 'Independent Linux project',
   title: 'CollinS Live is ready to explore.',
   description:
-    'The CollinS Live 0.8.10.1 amd64 image is available now. Download the supplied ISO and follow the preparation steps before booting it on your hardware.',
+    'The CollinS Live 1.2 Phoenix (96c1602) amd64 image is available now. Download the supplied ISO and follow the preparation steps before booting it on your hardware.',
 };
 
 export const releaseInfo = {
   name: 'CollinS Live',
-  version: '0.8.10.1',
+  version: '1.2 Phoenix (96c1602)',
+  shortVersion: '1.2 Phoenix',
+  build: '96c1602',
   channel: 'Live image',
+  statusChannel: 'Stable',
+  buildStatus: 'Live public build',
   architecture: 'amd64',
-  downloadUrl: 'https://archive.org/download/collins-live-0.8.10.1-amd64/collins-live-0.8.10.1-amd64.iso',
-  fileSize: '2.2 GB',
-  checksumUrl: 'https://archive.org/download/collins-live-0.8.10.1-amd64/collins-live-0.8.10.1-amd64.iso.sha256',
+  fileName: 'collins-1.2-phoenix-amd64.iso',
+  downloadUrl: 'https://archive.org/download/collins-1.2-phoenix-amd64/collins-1.2-phoenix-amd64.iso',
+  archiveUrl: 'https://archive.org/details/collins-1.2-phoenix-amd64',
+  fileSize: '2.5 GB',
+  checksumUrl: 'https://archive.org/download/collins-1.2-phoenix-amd64.iso/collins-1.2-phoenix-amd64.iso.sha256',
 } as const;
 
 export type WalletSymbol = 'USDT' | 'USDC' | 'BTC' | 'SOL' | 'BNB';
