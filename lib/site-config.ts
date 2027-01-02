@@ -31,13 +31,11 @@ export const releaseInfo = {
   statusChannel: 'Stable',
   buildStatus: 'Live public build',
   architecture: 'amd64',
-  // Archive.org still serves the ISO under its original 0.8.10.1 asset name, so the
-  // filename and URLs stay matched to the file that actually downloads and hashes.
-  fileName: 'collins-live-0.8.10.1-amd64.iso',
-  downloadUrl: 'https://archive.org/download/collins-live-0.8.10.1-amd64/collins-live-0.8.10.1-amd64.iso',
-  archiveUrl: 'https://archive.org/details/collins-live-0.8.10.1-amd64',
+  fileName: 'collins-1.2-phoenix-amd64.iso',
+  downloadUrl: 'https://archive.org/download/collins-1.2-phoenix-amd64/collins-1.2-phoenix-amd64.iso',
+  archiveUrl: 'https://archive.org/details/collins-1.2-phoenix-amd64',
   fileSize: '2.7 GB',
-  checksumUrl: 'https://archive.org/download/collins-live-0.8.10.1-amd64/collins-live-0.8.10.1-amd64.iso.sha256',
+  checksumUrl: 'https://archive.org/download/collins-1.2-phoenix-amd64/collins-1.2-phoenix-amd64.iso.sha256',
 } as const;
 
 export type WalletSymbol = 'USDT' | 'USDC' | 'BTC' | 'SOL' | 'BNB';
