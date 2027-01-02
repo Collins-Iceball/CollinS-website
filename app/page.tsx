@@ -43,7 +43,7 @@ export default function Home() {
           <div className="hero-layout">
             <Reveal className="hero-copy">
               <span className="eyebrow eyebrow-gold">
-                <span className="eyebrow-pulse" /> The independent Linux experience · Live {releaseInfo.version}
+                <span className="eyebrow-pulse" /> The independent Linux experience · Live {releaseInfo.shortVersion}
               </span>
               <h1>
                 Meet CollinS.

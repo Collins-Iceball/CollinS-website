@@ -10,12 +10,12 @@ import { projectStatus, releaseInfo, repositoryUrl } from '@/lib/site-config';
 
 export const metadata = pageMetadata({
   title: 'Downloads',
-  description: 'Download the available CollinS Live 0.8.10.1 amd64 image and prepare it safely for a test boot.',
+  description: `Download the available ${releaseInfo.name} ${releaseInfo.version} amd64 image and prepare it safely for a test boot.`,
   path: '/downloads',
 });
 
 const installSteps = [
-  ['01', 'Download the live ISO', 'Get CollinS Live 0.8.10.1 for amd64 from the supplied download link.'],
+  ['01', 'Download the live ISO', `Get ${releaseInfo.name} ${releaseInfo.version} for ${releaseInfo.architecture} from the supplied download link.`],
   ['02', 'Verify the checksum', 'Download the supplied SHA-256 file and compare it with your downloaded ISO before booting.'],
   ['03', 'Create a bootable USB', 'Use a trusted image-writing tool to prepare a USB drive. Back up anything important first.'],
   ['04', 'Boot and explore', 'Start your computer from the USB and follow the on-screen installation guidance for the verified build.'],
@@ -35,7 +35,7 @@ export default function DownloadsPage() {
             <em>starts here.</em>
           </>
         }
-        description="CollinS Live 0.8.10.1 is available as an amd64 image. Download it, prepare a bootable USB, and explore the current experience with care."
+        description={`${releaseInfo.name} ${releaseInfo.version} is available as an ${releaseInfo.architecture} image. Download it, prepare a bootable USB, and explore the current experience with care.`}
         aside={
           <div className="page-hero-stamp">
             <ReleaseSeal />

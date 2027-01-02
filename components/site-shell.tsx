@@ -141,7 +141,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
                   <Github size={16} aria-hidden="true" /> View source on GitHub <ArrowUpRight size={14} aria-hidden="true" />
                 </a>
                 <p className="mobile-nav-status">
-                  <span className="status-pulse" /> {releaseInfo.name} {releaseInfo.version} · {releaseInfo.architecture}
+                  <span className="status-pulse" /> {releaseInfo.name} {releaseInfo.shortVersion} · {releaseInfo.architecture}
                 </p>
               </div>
             </nav>
@@ -165,7 +165,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
               A different perspective.
             </p>
             <span className="footer-chip">
-              <span className="status-pulse" /> {releaseInfo.name} {releaseInfo.version} · {releaseInfo.architecture}
+              <span className="status-pulse" /> {releaseInfo.name} {releaseInfo.shortVersion} · {releaseInfo.architecture}
             </span>
           </div>
           <div className="footer-links">
